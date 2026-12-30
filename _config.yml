@@ -1,0 +1,12 @@
+title: "Web 网络与性能调试"
+description: "HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。"
+lang: zh-CN
+url: https://joytuner.github.io
+baseurl: /web-performance-guide
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
