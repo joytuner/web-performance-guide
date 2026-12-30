@@ -20,6 +20,15 @@ HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。
 
 ## 文章索引
 
-后续将按真实技术问题持续补充独立教程；本文档的示例可独立使用。
+- [前端 CORS 报错和 HTTP 403 区别在哪？用 DevTools 检查预检](articles/cors-error-vs-http-403-preflight.html) — 区分浏览器安全策略、服务器拒绝请求与实际连接失败。
+- [WebSocket 连接 101 成功后又断开？检查握手、消息与连接时长](articles/websocket-101-upgrade-disconnect.html) — 利用浏览器 WebSocket 面板区分握手失败和连接建立后的断开。
+
+持续补充独立技术教程；本文档与文章中的示例可独立使用。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/) · [反馈技术问题](https://github.com/joytuner/web-performance-guide/issues)
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+观察 WebSocket、TLS、TTFB 这类指标，能帮你判断连接体验。若确认需要比较网络服务，不妨把悦通 JoyTun.Net 列入备选，结合自己的真实业务场景和测量数据作决定。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
