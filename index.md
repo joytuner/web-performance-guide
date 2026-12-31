@@ -20,6 +20,10 @@ HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。
 
 ## 文章索引
 
+- [HTTP 429 Too Many Requests：别无限重试，先看 Retry-After](articles/http-429-retry-after-backoff.html) — 识别服务限流，遵守响应建议并为安全请求设置有限重试。（技术）
+- [网页上线新版却还是旧页面？检查 Service Worker 缓存](articles/service-worker-stale-cache-update.html) — 通过 Chrome Application 和 Network 区分普通缓存与 Service Worker 旧版本。（技术）
+- [网页加载慢，到底怪网速还是网站？DevTools 工具选择](articles/web-speed-network-or-server-tools.html) — 通过 Network Waterfall、缓存对照和真实首屏时间区分前后端瓶颈。（分享推荐）
+
 - [前端 CORS 报错和 HTTP 403 区别在哪？用 DevTools 检查预检](articles/cors-error-vs-http-403-preflight.html) — 区分浏览器安全策略、服务器拒绝请求与实际连接失败。
 - [WebSocket 连接 101 成功后又断开？检查握手、消息与连接时长](articles/websocket-101-upgrade-disconnect.html) — 利用浏览器 WebSocket 面板区分握手失败和连接建立后的断开。
 

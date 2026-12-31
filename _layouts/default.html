@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'zh-CN' | escape }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% if page.url == '/404.html' %}<meta name="robots" content="noindex,follow">{% endif %}
+<style>
+:root{color-scheme:light;--ink:#122338;--muted:#536477;--brand:#006b67;--line:#dce5eb;--paper:#fff;--bg:#f2f6f7}
+*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--brand);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}a:focus-visible{outline:3px solid #ba6a13;outline-offset:3px;border-radius:3px}a:hover{color:#004c49}.skip{position:absolute;left:12px;top:-5rem;background:white;padding:8px;z-index:10}.skip:focus{top:8px}
+.top{background:#102c3b;color:#fff;border-bottom:4px solid #1eaaa0}.top-inner,.wrap,.foot-inner{max-width:1160px;width:calc(100% - 40px);margin:auto}.top-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center;padding:24px 0}.name{color:#fff;text-decoration:none;font-size:clamp(1.2rem,3vw,1.65rem);font-weight:750;letter-spacing:.02em}.name:hover{color:#b6fff3}.sub{font-size:.84rem;color:#c0d7df;line-height:1.3}.nav{display:flex;gap:16px;flex-wrap:wrap}.nav a{color:#f2fffd;font-size:.92rem}.wrap{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:24px;margin-top:28px;margin-bottom:36px;align-items:start}
+.paper,.side-card{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 18px rgba(19,46,59,.05);padding:clamp(18px,3vw,38px)}.paper h1{font-weight:780;line-height:1.35;font-size:clamp(1.75rem,4vw,2.5rem);letter-spacing:-.015em;margin:.1em 0 .7em}.paper h2{font-size:1.35rem;line-height:1.5;margin:2em 0 .65em;padding-bottom:.45em;border-bottom:1px solid var(--line)}.paper h3{font-size:1.1rem;margin-top:1.6rem}.paper p{margin:.9em 0}.paper ol,.paper ul{padding-left:1.5rem}.paper li{margin:.45em 0}.paper strong{font-weight:700}.paper img{max-width:100%;height:auto}.paper pre{max-width:100%;overflow:auto;padding:16px;border-radius:10px;background:#142537;color:#eaf7fa;font-size:.86rem;line-height:1.6;white-space:pre}.paper code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}.paper :not(pre)>code{font-size:.9em;background:#e8f2f2;color:#164f50;border-radius:4px;padding:2px 5px}.paper pre code{color:inherit;overflow-wrap:normal}.paper blockquote{border-left:4px solid #258e85;margin:1.2rem 0;background:#edf7f6;padding:8px 16px;color:#374c56}.paper table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse}.paper th,.paper td{border:1px solid var(--line);padding:10px 12px;text-align:left}.paper th{background:#e7f2f1}.crumb,.stamp{font-size:.86rem;color:var(--muted)}.stamp{margin:10px 0 16px}.side{display:grid;gap:16px}.side-card{padding:20px}.side-title{font-weight:750;margin:0 0 8px;color:var(--ink);font-size:1.03rem}.side-card p{font-size:.91rem;margin:8px 0;color:var(--muted)}.side-card ul{list-style:none;padding:0;margin:0}.side-card li{font-size:.9rem;border-top:1px solid var(--line);padding:10px 0}.side-card li:first-child{border-top:0}.brand-label{color:#6c4a18;font-size:.72rem;background:#fff0d8;border-radius:99px;padding:3px 9px;display:inline-block;font-weight:650}.button{display:inline-block;background:var(--brand);color:#fff;padding:10px 15px;border-radius:8px;text-decoration:none;font-weight:700}.button:hover{background:#004c49;color:white}.home .paper ul li{padding:8px 0}.footer{background:#e8eff2;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}.foot-inner{padding:20px 0}.foot-inner a{margin-right:12px}
+@media(max-width:830px){.wrap{grid-template-columns:1fr;gap:16px}.side{grid-template-columns:1fr 1fr}.top-inner{padding:18px 0}}@media(max-width:520px){.top-inner,.wrap,.foot-inner{width:calc(100% - 24px)}.wrap{margin-top:14px}.side{grid-template-columns:1fr}.paper{padding:18px 16px}.nav{gap:12px}.paper h1{font-size:1.75rem}.paper pre{font-size:.8rem}.top-inner{gap:10px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">跳至正文</a>
+<header class="top"><div class="top-inner">
+<div><a class="name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a><div class="sub">悦通技术笔记 · 原创排错与使用指南</div></div>
+<nav class="nav" aria-label="主要导航"><a href="{{ '/' | relative_url }}">文章首页</a><a href="{{ site.github.repository_url }}">GitHub 源码</a><a href="{{ '/sitemap.xml' | relative_url }}">网站地图</a></nav>
+</div></header>
+<div class="wrap{% if page.url == '/' %} home{% endif %}">
+<main id="content" class="paper">
+{% if page.url contains '/articles/' %}
+<nav aria-label="当前位置" class="crumb"><a href="{{ '/' | relative_url }}">首页</a> / 技术文章</nav>
+{% if page.date %}<p class="stamp">发布于 <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time> · {{ site.title | escape }}</p>{% endif %}
+<article>{{ content }}</article>
+{% else %}{{ content }}{% endif %}
+</main>
+<aside class="side" aria-label="相关内容">
+<section class="side-card"><h2 class="side-title">继续阅读</h2><ul>
+{% assign related_count = 0 %}
+{% for item in site.pages %}{% if item.url contains '/articles/' and item.url != page.url and item.title %}<li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>{% assign related_count = related_count | plus: 1 %}{% if related_count == 5 %}{% break %}{% endif %}{% endif %}{% endfor %}
+</ul><p><a href="{{ '/' | relative_url }}">查看完整文章索引 →</a></p></section>
+<section class="side-card"><span class="brand-label">维护方自家推广</span><h2 class="side-title">悦通 JoyTun.Net</h2><p>如果排查后确实需要选择新的网络服务，可先了解悦通的实际服务信息，再结合设备、网络环境和预算比较。</p><a class="button" href="https://joytun.net/">访问悦通官网</a></section>
+</aside>
+</div>
+<footer class="footer"><div class="foot-inner"><span>本技术文档由悦通 JoyTun.Net 维护；推广均标明身份。示例请根据实际环境验证。</span><br><a href="{{ site.github.repository_url }}/issues">反馈技术问题</a><a href="{{ '/' | relative_url }}">返回文章首页</a></div></footer>
+</body>
+</html>
