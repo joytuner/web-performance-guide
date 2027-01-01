@@ -22,4 +22,4 @@ Lighthouse 跑到 95 分，不说明每个真实用户打开网页都是一样�
 ## 参考与延伸
 
 - [官方文档或技术标准](https://web.dev/articles/optimize-vitals-lighthouse)
-- [网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求](https://joytuner.github.io/web-performance-guide/articles/http-etag-304-cache.html)
+- [网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求](https://docs.joytun.net/web-performance-guide/articles/http-etag-304-cache.html)

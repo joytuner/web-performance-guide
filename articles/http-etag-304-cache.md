@@ -31,4 +31,4 @@ curl -I -H 'If-None-Match: "实际ETag"' https://example.com/
 ## 参考与延伸
 
 - [官方文档或技术标准](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/304)
-- [首屏 LCP 很慢？先别给第一张大图加 loading=lazy](https://joytuner.github.io/web-performance-guide/articles/lcp-hero-image-lazy-loading.html)
+- [首屏 LCP 很慢？先别给第一张大图加 loading=lazy](https://docs.joytun.net/web-performance-guide/articles/lcp-hero-image-lazy-loading.html)

@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://web.dev/articles/optimize-lcp)
-- [Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用](https://joytuner.github.io/web-performance-guide/articles/lighthouse-vs-crux-field-data.html)
+- [Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用](https://docs.joytun.net/web-performance-guide/articles/lighthouse-vs-crux-field-data.html)
