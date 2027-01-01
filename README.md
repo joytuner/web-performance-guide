@@ -14,6 +14,10 @@ HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。
 
 ## 文章索引
 
+- [网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求](articles/http-etag-304-cache.md) — 验证请求头与响应头，理解 304 为什么通常没有响应正文。（技术）
+- [首屏 LCP 很慢？先别给第一张大图加 loading=lazy](articles/lcp-hero-image-lazy-loading.md) — 从关键图片的发现时间、加载时间和渲染延迟拆解首屏慢。（技术）
+- [Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用](articles/lighthouse-vs-crux-field-data.md) — 分别使用开发复现和实际用户指标，不用单次跑分代表全部用户。（分享推荐）
+
 - [HTTP 429 Too Many Requests：别无限重试，先看 Retry-After](articles/http-429-retry-after-backoff.md) — 识别服务限流，遵守响应建议并为安全请求设置有限重试。（技术）
 - [网页上线新版却还是旧页面？检查 Service Worker 缓存](articles/service-worker-stale-cache-update.md) — 通过 Chrome Application 和 Network 区分普通缓存与 Service Worker 旧版本。（技术）
 - [网页加载慢，到底怪网速还是网站？DevTools 工具选择](articles/web-speed-network-or-server-tools.md) — 通过 Network Waterfall、缓存对照和真实首屏时间区分前后端瓶颈。（分享推荐）
