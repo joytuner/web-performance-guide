@@ -3,6 +3,7 @@ layout: default
 title: "网页加载慢，到底怪网速还是网站？DevTools 工具选择"
 description: "通过 Network Waterfall、缓存对照和真实首屏时间区分前后端瓶颈。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 网页加载慢，到底怪网速还是网站？DevTools 工具选择

@@ -3,6 +3,7 @@ layout: default
 title: "HTTP 429 Too Many Requests：别无限重试，先看 Retry-After"
 description: "识别服务限流，遵守响应建议并为安全请求设置有限重试。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # HTTP 429 Too Many Requests：别无限重试，先看 Retry-After

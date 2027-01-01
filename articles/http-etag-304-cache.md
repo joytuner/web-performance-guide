@@ -3,6 +3,7 @@ layout: default
 title: "网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求"
 description: "验证请求头与响应头，理解 304 为什么通常没有响应正文。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求

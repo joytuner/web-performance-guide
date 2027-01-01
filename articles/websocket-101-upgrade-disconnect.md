@@ -3,6 +3,7 @@ layout: default
 title: "WebSocket 连接 101 成功后又断开？检查握手、消息与连接时长"
 description: "利用浏览器 WebSocket 面板区分握手失败和连接建立后的断开。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # WebSocket 连接 101 成功后又断开？检查握手、消息与连接时长

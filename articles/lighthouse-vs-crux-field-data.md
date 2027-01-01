@@ -3,6 +3,7 @@ layout: default
 title: "Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用"
 description: "分别使用开发复现和实际用户指标，不用单次跑分代表全部用户。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用

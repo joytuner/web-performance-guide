@@ -3,6 +3,7 @@ layout: default
 title: "网页上线新版却还是旧页面？检查 Service Worker 缓存"
 description: "通过 Chrome Application 和 Network 区分普通缓存与 Service Worker 旧版本。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 网页上线新版却还是旧页面？检查 Service Worker 缓存

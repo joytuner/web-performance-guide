@@ -3,6 +3,7 @@ layout: default
 title: "首屏 LCP 很慢？先别给第一张大图加 loading=lazy"
 description: "从关键图片的发现时间、加载时间和渲染延迟拆解首屏慢。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 首屏 LCP 很慢？先别给第一张大图加 loading=lazy

@@ -3,6 +3,7 @@ layout: default
 title: "前端 CORS 报错和 HTTP 403 区别在哪？用 DevTools 检查预检"
 description: "区分浏览器安全策略、服务器拒绝请求与实际连接失败。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # 前端 CORS 报错和 HTTP 403 区别在哪？用 DevTools 检查预检
