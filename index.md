@@ -2,7 +2,7 @@
 layout: default
 title: "Web 网络与性能调试"
 description: "HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。"
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Web 网络与性能调试
@@ -20,6 +20,10 @@ HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。
 单次测试不要下结论，改动前后用同样的缓存条件测试。导出 HAR 时选择不包含敏感数据的版本，仍然检查是否有 token 或个人信息。参考 [Chrome Network 面板参考](https://developer.chrome.com/docs/devtools/network/reference/)。
 
 ## 文章索引
+
+- [Chrome Network 如何看 HTTP/2 还是 HTTP/3？协议协商不等于网速](articles/http2-http3-devtools-protocol.html) — 使用 DevTools Protocol 和 Timing 查看实际协议、失败请求及页面体验。（技术）
+- [网页文字一开始空白，后来突然出现？检查 Web Font 加载](articles/web-font-slow-render-network.html) — 用 Chrome DevTools 识别字体下载耗时、渲染延迟和 font-display 策略。（技术）
+- [浏览器打开网页慢：该换机场、清扩展，还是优化网站？](articles/browser-speed-extensions-or-network-choice.html) — 用清洁浏览器配置、同一 HTTPS 页面和 Network 瀑布图切分原因。（分享推荐）
 
 - [网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求](articles/http-etag-304-cache.html) — 验证请求头与响应头，理解 304 为什么通常没有响应正文。（技术）
 - [首屏 LCP 很慢？先别给第一张大图加 loading=lazy](articles/lcp-hero-image-lazy-loading.html) — 从关键图片的发现时间、加载时间和渲染延迟拆解首屏慢。（技术）

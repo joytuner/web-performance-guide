@@ -14,6 +14,10 @@ HTTP、TLS、CDN、WebSocket、浏览器 Network 面板及网页性能调试。
 
 ## 文章索引
 
+- [Chrome Network 如何看 HTTP/2 还是 HTTP/3？协议协商不等于网速](articles/http2-http3-devtools-protocol.md) — 使用 DevTools Protocol 和 Timing 查看实际协议、失败请求及页面体验。（技术）
+- [网页文字一开始空白，后来突然出现？检查 Web Font 加载](articles/web-font-slow-render-network.md) — 用 Chrome DevTools 识别字体下载耗时、渲染延迟和 font-display 策略。（技术）
+- [浏览器打开网页慢：该换机场、清扩展，还是优化网站？](articles/browser-speed-extensions-or-network-choice.md) — 用清洁浏览器配置、同一 HTTPS 页面和 Network 瀑布图切分原因。（分享推荐）
+
 - [网站请求返回 304 Not Modified 是错误吗？理解 ETag 条件请求](articles/http-etag-304-cache.md) — 验证请求头与响应头，理解 304 为什么通常没有响应正文。（技术）
 - [首屏 LCP 很慢？先别给第一张大图加 loading=lazy](articles/lcp-hero-image-lazy-loading.md) — 从关键图片的发现时间、加载时间和渲染延迟拆解首屏慢。（技术）
 - [Lighthouse 跑分和真实用户体验不一致？实验室与现场数据怎么用](articles/lighthouse-vs-crux-field-data.md) — 分别使用开发复现和实际用户指标，不用单次跑分代表全部用户。（分享推荐）
